@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ふしぎな生き物 ふにゃもらけ - 25周年記念紹介</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&display=swap');
+
+        body {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            background-color: #fffbeb;
+            color: #5d4037;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #ffed4a 0%, #ffc107 100%);
+        }
+
+        .card {
+            background: white;
+            border-radius: 1.5rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .timeline-dot {
+            width: 1rem;
+            height: 1rem;
+            background-color: #ffc107;
+            border-radius: 50%;
+            position: absolute;
+            left: -0.5rem;
+            top: 0.5rem;
+        }
+
+        .char-float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .badge-25th {
+            background: #e91e63;
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: bold;
+            display: inline-block;
+            box-shadow: 0 4px 0 #ad1457;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header / Hero -->
+    <header class="hero-gradient text-white py-16 px-4 relative overflow-hidden">
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <div class="mb-4">
+                <span class="badge-25th text-lg">祝・25周年（2025.11）</span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 drop-shadow-md">
+                ふしぎな生き物<br>ふにゃもらけ
+            </h1>
+            <p class="text-lg md:text-xl opacity-90 max-w-2xl mx-auto leading-relaxed">
+                2000年、ふにゃもら星から地球に遊びにやってきた。<br>
+                地球の美味しいものと、みんなとの交流がだいすき。
+            </p>
+            <!-- Character Illustration Placeholder -->
+            <div class="mt-10 flex justify-center">
+                <div class="w-48 h-48 bg-white/30 rounded-full flex items-center justify-center char-float border-4 border-white">
+                    <span class="text-6xl">🍮</span>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative Clouds -->
+        <div class="absolute bottom-0 left-0 w-full h-16 bg-white" style="clip-path: ellipse(70% 100% at 50% 100%);"></div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-12 space-y-20">
+
+        <!-- 1. Profile Section -->
+        <section>
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6 border-b-4 border-yellow-400 inline-block">正体と設定</h2>
+                    <div class="space-y-4 text-lg">
+                        <div class="flex items-start gap-3">
+                            <span class="text-2xl">✨</span>
+                            <p><strong>出身:</strong> ふにゃもら星（2000年11月1日来訪）</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-2xl">🌍</span>
+                            <p><strong>目的:</strong> 地球侵略…ではなく、ただ遊びたい！美味しいものを食べたい！</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-2xl">🍰</span>
+                            <p><strong>主食:</strong> おやつや美味しいもの全般。ユーザーからもらう「ご飯」で成長します。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 p-8 bg-yellow-50 rounded-3xl border-2 border-dashed border-yellow-300">
+                    <div class="text-center space-y-2">
+                        <span class="text-5xl block">🏠</span>
+                        <p class="font-bold">居心地のいい部屋に居着いています</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. History Section -->
+        <section class="bg-white p-8 md:p-12 rounded-[2rem] shadow-sm">
+            <h2 class="text-3xl font-bold mb-10 text-center">キャラクターの歴史と進化</h2>
+            <div class="relative border-l-2 border-yellow-200 ml-4 md:mx-auto md:max-w-2xl space-y-12">
+                
+                <div class="relative pl-8">
+                    <div class="timeline-dot"></div>
+                    <h3 class="text-xl font-bold text-yellow-600">2000年：デスクトップから誕生</h3>
+                    <p class="mt-2 text-gray-600">PCのデスクトップに常駐するアクセサリーソフトとして誕生。ここから伝説が始まりました。</p>
+                </div>
+
+                <div class="relative pl-8">
+                    <div class="timeline-dot"></div>
+                    <h3 class="text-xl font-bold text-yellow-600">iモード時代：ガラケーの覇者</h3>
+                    <p class="mt-2 text-gray-600">フィーチャーフォン向けアプリとして爆発的人気に。多くのユーザーのポケットの中に「ふにゃ」がいました。</p>
+                </div>
+
+                <div class="relative pl-8">
+                    <div class="timeline-dot"></div>
+                    <h3 class="text-xl font-bold text-yellow-600">2015年：スマホ版スタート</h3>
+                    <p class="mt-2 text-gray-600">現在も大人気のスマホアプリ版が登場。グラフィックも遊びやすさも大幅にパワーアップ！</p>
+                </div>
+
+                <div class="relative pl-8">
+                    <div class="timeline-dot"></div>
+                    <h3 class="text-xl font-bold text-pink-600">2025年11月：25周年</h3>
+                    <p class="mt-2 text-gray-600">株式会社ピースによって、20年以上にわたり愛され、大切に運営され続けています。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Features Grid -->
+        <section>
+            <h2 class="text-3xl font-bold mb-10 text-center">ゲーム内の特徴的な仕組み</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="card p-8 text-center">
+                    <div class="text-4xl mb-4">💰</div>
+                    <h3 class="text-xl font-bold mb-3">バイトで稼ぐ</h3>
+                    <p class="text-gray-600 text-sm">ふにゃもらけ自身がバイトに行き、マネーを稼いでくる自立した一面も！</p>
+                </div>
+                <div class="card p-8 text-center">
+                    <div class="text-4xl mb-4">📮</div>
+                    <h3 class="text-xl font-bold mb-3">伝言板と交流</h3>
+                    <p class="text-gray-600 text-sm">他のユーザーの部屋に遊びに行き、ゆるいメッセージを残すソーシャル要素。</p>
+                </div>
+                <div class="card p-8 text-center">
+                    <div class="text-4xl mb-4">🛠️</div>
+                    <h3 class="text-xl font-bold mb-3">クラフト要素</h3>
+                    <p class="text-gray-600 text-sm">集めた素材を職人に渡し、オリジナルの家具や服を作ってもらえます。</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-stone-800 text-white py-12 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-2xl font-bold mb-4">これからも、ふにゃもらけと一緒に。</h2>
+            <p class="opacity-70 text-sm mb-8">
+                Developed by 株式会社ピース (ピース！)
+            </p>
+            <div class="flex justify-center gap-4">
+                <a href="#" class="bg-yellow-500 hover:bg-yellow-400 text-white px-6 py-3 rounded-full font-bold transition">アプリをチェック</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // シンプルなインタラクションを追加可能
+        console.log("ふにゃもらけ25周年おめでとう！");
+    </script>
+</body>
+</html>
